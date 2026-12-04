@@ -8,7 +8,7 @@ Canonical files:
 
 - `charly.yml`: the `search-tools:`, `python-gobject:`, `agent-tools:` and `hello-web:`
   candies.
-- `.github/workflows/tag-on-merge.yml`: the CalVer tag and `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml`: the CalVer tag at the squash commit on merge.
 - `README.md`: the user overview only, never agent guidance.
 
 ## Load these skills first (R0)
@@ -30,6 +30,6 @@ Canonical files:
 
 ## Landing
 
-- PR-only, through the org-required `charly/pr-validator`. History lives in `CHANGELOG/`.
+- PR-only, through the org-required `charly/pr-validator`. History is `git log`: one squash commit per PR, at its CalVer tag.
 - The authoritative rulebook is the umbrella `AGENTS.md` in `opencharly/opencharly`. Do not
   restate its rules here.

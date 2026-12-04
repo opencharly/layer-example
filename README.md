@@ -42,7 +42,7 @@ my-box:
 
 - `charly.yml`: the four candies (`search-tools`, `python-gobject`, `agent-tools` and
   `hello-web`), each with the checks that show it works.
-- `.github/workflows/tag-on-merge.yml`: the CalVer tag and `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml`: the CalVer tag at the squash commit on merge.
 - `README.md`: this overview.
 
 ## Related
