@@ -94,8 +94,9 @@ hello-web:
             "debian,ubuntu":
                 package:
                     - python3
-        port:
-            - 8080
+        provide:
+            endpoint:
+                port-8080: {port: 8080}
         service:
             - name: hello-web
               exec: python3 -m http.server 8080 --directory /srv/hello
